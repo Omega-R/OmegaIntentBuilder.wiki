@@ -2,3 +2,4 @@
   * [Call Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Call-Intent) 
   * [Email Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Email-Intent)
   * [Share Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Share-Intent)
+  * [Web Browser Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Web-Intent)

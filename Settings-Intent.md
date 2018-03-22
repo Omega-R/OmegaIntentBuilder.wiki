@@ -12,6 +12,8 @@ OmegaIntentBuilder.from(context)
 
 wifi() - show settings to allow configuration of Wi-Fi.
 
+wifiIp() - show settings to allow configuration of a static IP address for Wi-Fi.
+
 locationSource() - show settings to allow configuration of current location sources.
 
 accessibility() - show settings for accessibility modules.
@@ -77,3 +79,71 @@ memoryCard() - show settings for memory card storage.
 networkOperator() - show settings for selecting the network operator.
 
 nfsSharing() - show NFC Sharing settings.
+
+nfcPayment() - show NFC Tap & Pay settings, this shows UI that allows the user to configure Tap&Pay settings.
+
+nfc() - show NFC settings.
+
+notificationListener() - show Notification listener settings.
+
+notificationPolicyAccess() - show Do Not Disturb access settings.
+
+print() - show the top level print settings.
+
+privacy() - show settings to allow configuration of privacy options.
+
+quickLaunch() - show settings to allow configuration of quick launch shortcuts.
+
+requestIgnoreBatteryOptimizations() - Ask the user to allow an app to ignore battery optimizations (that is, put them on the whitelist of apps shown by ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS).
+
+search() - show settings for global search
+
+security() - show settings to allow configuration of security and location privacy.
+
+regulatoryInfo() - show the regulatory information screen for the device.
+
+sound() - show settings to allow configuration of sound and volume.
+
+sync() - show settings to allow configuration of sync settings.
+
+usageAccess() - show settings to control access to usage information.
+
+userDictionary() - show settings to manage the user input dictionary.
+
+voiceControlAirplaneMode() - modify Airplane mode settings using a voice command.
+
+voiceControlBatterySaverMode() - modify Battery Saver mode setting using a voice command.
+
+voiceControlDontDisturb() - modify do not disturb mode settings.
+
+voiceInput() - show settings to configure input methods, in particular allowing the user to enable input methods.
+
+vpn() - show settings to allow configuration of VPN.
+
+vrListener() - show VR listener settings.
+
+webview() - allows user to select current webview implementation.
+
+wireless() - show settings to allow configuration of wireless controls such as Wi-Fi, Bluetooth and Mobile networks.
+
+authority()
+
+accountTypes() - limit available options in launched activity based on the given account types.
+
+airplaneModeEnabled() - enable or disable Airplane Mode.
+
+extraAuthorities() - limit available options in launched activity based on the given authority.
+
+batterySaverModeEnabled() - enable or disable Battery saver mode.
+
+extraDontDisturbModeEnabled() - enable or disable Do Not Disturb mode.
+
+extraDontDisturbModeMinutes() - how many minutes to enable do not disturb mode for.
+
+extraInputMethodId()
+
+categoryUsageAccessConfig() - show application settings related to usage access.
+
+metadataUsageAccessReason() - Metadata key: Reason for needing usage access.
+
+applicationSettingsInfo("Package name") - show application detail settings.

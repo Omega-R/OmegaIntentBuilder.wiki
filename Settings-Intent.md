@@ -4,7 +4,6 @@ Activity Action: Show system settings.
 OmegaIntentBuilder.from(context)
                 .settings()
                 .wifi()
-                .createIntentHandler()
                 .startActivity();
 ```
 

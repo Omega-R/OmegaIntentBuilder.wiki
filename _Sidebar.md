@@ -5,4 +5,4 @@
   * [Web Browser Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Web-Intent)
   * [Settings Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Settings-Intent)
   * [Speech to text](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Speech-to-text)
-  * [Sms Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Sms-Intent)
+  * [GooglePlayStore Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Google-play-store)

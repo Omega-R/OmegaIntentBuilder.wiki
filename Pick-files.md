@@ -1,6 +1,6 @@
 Allow the user to select a particular kind of data and return it.
 
 * [Audio](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Audio-Pick)
-* Contact
+* [Contact](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Contact-Pick)
 * [Image](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Image-Pick)
-* Video
+* [Video](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Video-Pick)

@@ -8,8 +8,8 @@
 If you wan't annotate your class with @OmegaExtra - this class should be implements Serializable
 
 # Usage
-* First step - annotate your activity with @OmegaActivity
-* Second step - annotate fields with @OmegaExtraModel or @OmegaExtra
+####  First step - annotate your activity with @OmegaActivity
+####  Second step - annotate fields with @OmegaExtraModel or @OmegaExtra
 
 ```
 @OmegaActivity
@@ -32,7 +32,7 @@ public class ShareFilesActivity extends Activity {
     }
 }
 ```
-* Third step - don't forget write AppOmegaIntentBuilder.inject(this); in onCreate method.
+#### Third step - don't forget write AppOmegaIntentBuilder.inject(this); in onCreate method.
 
 Model class
 ```
@@ -46,7 +46,7 @@ public class Model implements Serializable {
 }
 ```
 
-* Fourth step - fill out your data and start activity.
+#### Fourth step - fill out your data and start activity.
 ```
 public class MainActivity extends Acitity {
 
@@ -61,8 +61,7 @@ AppOmegaIntentBuilder.from(context)
 ```
 
 
-
-Also you cant use @OmegaActivity just for start activity. 
+#### Also you cant use @OmegaActivity just for start activity. 
 
 ```
 AppOmegaIntentBuilder.from(this)

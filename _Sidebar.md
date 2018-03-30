@@ -6,3 +6,4 @@
   * [Settings Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Settings-Intent)
   * [Speech to text](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Speech-to-text)
   * [GooglePlayStore Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Google-play-store)
+  * [Photo Capture Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Photo-Capture-Intent)

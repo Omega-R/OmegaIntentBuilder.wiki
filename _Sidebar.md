@@ -8,3 +8,5 @@
   * [GooglePlayStore Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Google-play-store)
   * [Photo Capture Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Photo-Capture-Intent)
   * [Map Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Map-Intent)
+  * [Crop Image Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Crop-Image-Intent)
+  

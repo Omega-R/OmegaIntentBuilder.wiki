@@ -1,3 +1,6 @@
+* [Build Extras](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Build-Extra)
+  * [Activity Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Build-Extra) 
+
 * Supported intents
   * [Call Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Call-Intent) 
   * [Email Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Email-Intent)

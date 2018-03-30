@@ -1,5 +1,5 @@
 Intent action to open map applications. 
-Supported map applications: GOOGLE MAPS, YANDEX MAPS, KAKAO MAP, NAVER MAP.
+Supported map applications: GOOGLE MAP, YANDEX MAP, KAKAO MAP, NAVER MAP.
 
 ```
 OmegaIntentBuilder.from(this)

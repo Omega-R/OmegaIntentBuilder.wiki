@@ -59,3 +59,14 @@ AppOmegaIntentBuilder.from(context)
 
 }
 ```
+
+
+
+Also you cant use @OmegaActivity just for start activity. 
+
+```
+AppOmegaIntentBuilder.from(this)
+                .appActivities()
+                .shareFilesActivity()
+                .startActivity();
+```

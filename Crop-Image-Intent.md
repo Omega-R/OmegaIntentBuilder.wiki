@@ -17,6 +17,7 @@ OmegaIntentBuilder.from(this)
 ```
 
 ```
+// Crop from internet
 OmegaIntentBuilder.from(this)
                 .cropImage()
                 .property(OUTPUT_X, OUTPUT_Y)

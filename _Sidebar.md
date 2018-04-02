@@ -1,6 +1,7 @@
 * [Build Extras](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Build-Extra)
   * [Activity Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Activity-Intent-builder)
-  * [Fragment Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Fragment-Extras-Builder) 
+  * [Fragment Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Fragment-Extras-Builder)
+  * [Service Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Service-Extras-Builder) 
 * Supported intents
   * [Call Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Call-Intent) 
   * [Email Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Email-Intent)

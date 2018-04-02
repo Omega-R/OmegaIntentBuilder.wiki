@@ -31,7 +31,7 @@ public class FirstFragment extends BaseFragment {
     }
 
 ```
-#### Third step - don't forget write AppOmegaFragmentBuilder.inject(this); in onCreate method.
+#### Third step - don't forget write AppOmegaFragmentBuilder.inject(this) in onCreate method.
 
 Model class
 ```

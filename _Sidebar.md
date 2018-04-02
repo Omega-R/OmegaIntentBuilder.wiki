@@ -1,4 +1,4 @@
-* [Build Extras](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Build-Extra)
+* [Build Extras](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Build-Extra) (code generation)
   * [Activity Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Activity-Intent-builder)
   * [Fragment Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Fragment-Extras-Builder)
   * [Service Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Service-Extras-Builder) 

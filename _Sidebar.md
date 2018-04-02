@@ -1,5 +1,5 @@
 * [Build Extras](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Build-Extra)
-  * [Activity Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Activity-Intent-builder)
+  * [Activity Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Activity-Extras-builder)
   * [Fragment Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Fragment-Extras-Builder)
   * [Service Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Service-Extras-Builder) 
 * Supported intents

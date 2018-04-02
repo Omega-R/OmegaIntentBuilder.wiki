@@ -4,6 +4,7 @@
   * [Service Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Service-Extras-Builder) 
 * Supported intents
   * [Activity Intent Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Activity-Intent-builder)
+  * [Service Intent Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Service-Intent-Builder)
   * [Call Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Call-Intent)
   * [Email Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Email-Intent)
   * [Share Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Share-Intent)

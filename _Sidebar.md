@@ -3,7 +3,8 @@
   * [Fragment Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Fragment-Extras-Builder)
   * [Service Extras Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Service-Extras-Builder) 
 * Supported intents
-  * [Call Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Call-Intent) 
+  * [Activity Intent Builder](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Activity-Intent-builder)
+  * [Call Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Call-Intent)
   * [Email Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Email-Intent)
   * [Share Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Share-Intent)
   * [Web Browser Intent](https://github.com/Omega-R/OmegaIntentBuilder/wiki/Web-Intent)

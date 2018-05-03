@@ -59,6 +59,7 @@ This is supported annotations type. Choose one for particular classes.
 ### **@OmegaExtra**        
 Annotate your fields with @OmegaExtra. If you want to annotate some object (not simple classes like - String, int, double...) this class should implement Serializable interface. 
 
+#### Java
 ```
 @OmegaExtra("your name") // You can use your owner name for generated method and key extras.
 protected String url1;
@@ -67,7 +68,7 @@ protected String url1;
 protected String url2;
 ```
 
-Kotlin 
+#### Kotlin 
 ```
 @OmegaExtra("your name")
 lateinit var url1 : String
@@ -75,13 +76,13 @@ lateinit var url1 : String
 
 ### **@OmegaExtraModel**        
 Annotate your fields with @OmegaExtraModel. Inside this object use @OmegaExtra annotation for fields. "OmegaExtraModel" also supports prefix for generated method. For each "OmegaExtra" fields inside "OmegaExtraModel" will be generated method with prefix.
-
+#### Java
 ```
 @OmegaExtraModel(prefix = "model")
 Model model = new Model(); // You should create instance of your class, because we don't know constructor type.
 ```
 
-Kotlin 
+#### Kotlin 
 ```
 @OmegaExtraModel(prefix = "model")
 var model : Model()

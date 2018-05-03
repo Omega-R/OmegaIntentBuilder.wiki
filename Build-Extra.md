@@ -17,10 +17,35 @@ allprojects {
 }
 ```
 **Step 2.** Add the dependency
+#### If you use only Java.
 ```
 dependencies {
-    compile 'com.github.Omega-R.OmegaIntentBuilder:annotations:1.1.0'
-    annotationProcessor 'com.github.Omega-R.OmegaIntentBuilder:processor:1.1.0'
+    implementation 'com.github.Omega-R.OmegaIntentBuilder:core:1.1.1'
+    // For extras
+    implementation 'com.github.Omega-R.OmegaIntentBuilder:annotations:1.1.1'
+    annotationProcessor 'com.github.Omega-R.OmegaIntentBuilder:processor:1.1.1'
+}
+```
+
+#### If you use Kotlin or Java with Kotlin, please use kapt instead java annotationProcessor. Main build.gradle file should look like this
+```
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-kapt'
+
+kapt {
+    generateStubs = true
+}
+
+android {
+    ......
+}    
+    
+dependencies {
+    implementation 'com.github.Omega-R.OmegaIntentBuilder:core:1.1.1'
+    // For extras
+    implementation 'com.github.Omega-R.OmegaIntentBuilder:annotations:1.1.1'
+    kapt 'com.github.Omega-R.OmegaIntentBuilder:processor:1.1.1'
 }
 ```
 
@@ -42,12 +67,24 @@ protected String url1;
 protected String url2;
 ```
 
+Kotlin 
+```
+@OmegaExtra("your name")
+lateinit var url1 : String
+```
+
 ### **@OmegaExtraModel**        
 Annotate your fields with @OmegaExtraModel. Inside this object use @OmegaExtra annotation for fields. "OmegaExtraModel" also supports prefix for generated method. For each "OmegaExtra" fields inside "OmegaExtraModel" will be generated method with prefix.
 
 ```
 @OmegaExtraModel(prefix = "model")
 Model model = new Model(); // You should create instance of your class, because we don't know constructor type.
+```
+
+Kotlin 
+```
+@OmegaExtraModel(prefix = "model")
+var model : Model()
 ```
 
 ```
